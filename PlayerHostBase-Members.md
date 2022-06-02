@@ -78,3 +78,14 @@ Stops playback and unloads media file.
 #### Restart
 
 Restarts playback.
+
+
+## Events
+
+#### MediaLoaded
+
+Occurs after a media file is loaded.
+
+#### MediaUnloaded
+
+Occurs after a media file is unloaded.
