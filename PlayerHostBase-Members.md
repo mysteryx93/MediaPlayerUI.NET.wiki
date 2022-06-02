@@ -37,7 +37,7 @@ Gets or sets the speed multiplier.
 
 #### SpeedInt
 
-Gets or sets the speed as an integer, where normal playback is 0.
+Gets or sets the speed as an integer, where normal playback is 0. Useful for binding to a slider.
 
 #### Title
 
