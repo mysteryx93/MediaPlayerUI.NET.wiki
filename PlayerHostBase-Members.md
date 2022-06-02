@@ -22,10 +22,6 @@ Gets or sets whether to loop.
 
 Gets or sets the playback position.
 
-#### PositionRefreshMilliseconds 
-
-Gets or sets the interval in milliseconds at which the position bar is updated. Default = 200.
-
 #### Source
 
 Gets or sets the path to the media file to play.
